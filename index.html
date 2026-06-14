@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A private, browser-only lead qualifier for freelance web designers. Decide whether to build a demo, run discovery, send a ballpark, or pause."
+    />
+    <meta name="theme-color" content="#f4efe3" />
+    <link rel="canonical" href="https://cloudycotton.github.io/demosprint-lite/" />
+    <link rel="icon" href="./assets/icon.png" />
+    <link rel="apple-touch-icon" href="./assets/icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DemoSprint Lite - Pre-Proposal Qualifier" />
+    <meta
+      property="og:description"
+      content="Score a web-design opportunity before spending unpaid hours on a demo or proposal."
+    />
+    <meta
+      property="og:url"
+      content="https://cloudycotton.github.io/demosprint-lite/"
+    />
+    <meta
+      property="og:image"
+      content="https://cloudycotton.github.io/demosprint-lite/assets/card.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DemoSprint Lite - Pre-Proposal Qualifier" />
+    <meta
+      name="twitter:description"
+      content="A private, browser-only lead qualifier for freelance web designers."
+    />
+    <meta
+      name="twitter:image"
+      content="https://cloudycotton.github.io/demosprint-lite/assets/card.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,750&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>DemoSprint Lite - Pre-Proposal Qualifier</title>
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="DemoSprint Lite home">
+        <span class="brand-mark">DS</span>
+        <span>
+          <strong>DemoSprint</strong>
+          <small>Lite / Lead Qualifier</small>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#qualifier">Qualifier</a>
+        <a href="https://cloudycotton.github.io/local-service-sites/demosprint/">
+          Pro bundle
+        </a>
+        <a href="https://github.com/cloudycotton/demosprint-lite">Source</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Free browser tool for web freelancers</p>
+          <h1 class="reveal delay-1">
+            Know when a lead is worth a
+            <em>demo.</em>
+          </h1>
+          <p class="hero-summary reveal delay-2">
+            Score the opportunity before you spend unpaid hours designing.
+            DemoSprint Lite recommends one next move: build a focused demo, run
+            discovery, send a ballpark, or pause.
+          </p>
+          <div class="hero-actions reveal delay-3">
+            <a class="button button-primary" href="#qualifier">Score a lead</a>
+            <span class="privacy-note">
+              <span class="status-dot" aria-hidden="true"></span>
+              No account. No analytics. Data stays in this tab.
+            </span>
+          </div>
+        </div>
+        <aside class="hero-card reveal delay-2" aria-label="How the tool works">
+          <div class="card-index">01 / BEFORE THE PROPOSAL</div>
+          <p class="scribble">Do not design from hope.</p>
+          <ol>
+            <li><span>Qualify</span> the actual opportunity.</li>
+            <li><span>Choose</span> the smallest useful response.</li>
+            <li><span>Protect</span> unpaid production time.</li>
+          </ol>
+          <div class="card-stamp">Runs locally</div>
+        </aside>
+      </section>
+
+      <section class="qualifier-shell" id="qualifier">
+        <div class="section-heading">
+          <p class="eyebrow">The six-signal check</p>
+          <h2>Score what is known, not what you hope is true.</h2>
+        </div>
+
+        <div class="workspace">
+          <form id="lead-form" class="scorecard">
+            <div class="form-heading">
+              <div>
+                <span class="step-label">Input</span>
+                <h3>Opportunity facts</h3>
+              </div>
+              <span class="required-note">All fields required</span>
+            </div>
+
+            <label>
+              <span>What kind of project is it?</span>
+              <select name="projectType" required>
+                <option value="" selected disabled>Select a project type</option>
+                <option value="local-service website">Local-service website</option>
+                <option value="expert or consultant website">
+                  Expert or consultant website
+                </option>
+                <option value="SaaS or product page">SaaS or product page</option>
+                <option value="ecommerce website">Ecommerce website</option>
+                <option value="other website project">Other website project</option>
+              </select>
+              <small>Used only to make the generated brief specific.</small>
+            </label>
+
+            <label>
+              <span>How far has the conversation moved?</span>
+              <select name="dealStage" required>
+                <option value="" selected disabled>Select the current stage</option>
+                <option value="0">A first message or cold inquiry</option>
+                <option value="2">An intro call is booked</option>
+                <option value="4">Discovery is complete</option>
+                <option value="5">They asked for scope and price</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Is there a credible budget?</span>
+              <select name="budget" required>
+                <option value="" selected disabled>Select the known budget</option>
+                <option value="0">Unknown or avoided</option>
+                <option value="1">Under $1,000</option>
+                <option value="3">$1,000-$3,000</option>
+                <option value="4">$3,000-$10,000</option>
+                <option value="5">$10,000+</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Are you speaking with a decision-maker?</span>
+              <select name="decisionMaker" required>
+                <option value="" selected disabled>Select decision access</option>
+                <option value="0">No</option>
+                <option value="1">Not clear yet</option>
+                <option value="4">Yes</option>
+              </select>
+            </label>
+
+            <label>
+              <span>How specific is the business problem?</span>
+              <select name="problemClarity" required>
+                <option value="" selected disabled>Select problem clarity</option>
+                <option value="0">"We need a better website"</option>
+                <option value="2">A general goal is named</option>
+                <option value="4">A measurable business problem is clear</option>
+              </select>
+            </label>
+
+            <label>
+              <span>When do they need to act?</span>
+              <select name="timeline" required>
+                <option value="" selected disabled>Select the timeline</option>
+                <option value="0">Just exploring</option>
+                <option value="1">This quarter</option>
+                <option value="3">Within a month</option>
+                <option value="4">Within two weeks</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Are content and brand assets available?</span>
+              <select name="assets" required>
+                <option value="" selected disabled>Select asset readiness</option>
+                <option value="0">Nothing is ready</option>
+                <option value="1">Some assets exist</option>
+                <option value="3">Core copy, logo, and imagery are ready</option>
+              </select>
+            </label>
+
+            <button class="button button-primary submit-button" type="submit">
+              Score this lead
+              <span aria-hidden="true">-></span>
+            </button>
+          </form>
+
+          <section class="result-panel" aria-live="polite" aria-labelledby="result-title">
+            <div class="result-idle" id="result-idle">
+              <span class="step-label">Output</span>
+              <div class="idle-orbit" aria-hidden="true">
+                <span></span>
+                <b>?</b>
+              </div>
+              <h3 id="result-title">A recommendation, not a promise.</h3>
+              <p>
+                This score is a decision aid. It does not predict whether a
+                prospect will reply, approve a proposal, or buy.
+              </p>
+              <div class="idle-scale" aria-hidden="true">
+                <span>Pause</span>
+                <i></i>
+                <span>Demo</span>
+              </div>
+            </div>
+
+            <div class="result-content" id="result-content" hidden>
+              <div class="result-topline">
+                <span class="step-label">Recommendation</span>
+                <span class="score-pill" id="score-pill">0 / 25</span>
+              </div>
+              <p class="result-kicker" id="result-kicker"></p>
+              <h3 id="result-action"></h3>
+              <p class="result-summary" id="result-summary"></p>
+
+              <div class="result-block">
+                <h4>Do next</h4>
+                <ul id="result-steps"></ul>
+              </div>
+
+              <div class="warning-block">
+                <span>Boundary</span>
+                <p id="result-boundary"></p>
+              </div>
+
+              <div class="brief-block">
+                <div>
+                  <h4>Copyable response brief</h4>
+                  <button type="button" id="copy-brief">Copy brief</button>
+                </div>
+                <pre id="result-brief"></pre>
+              </div>
+
+              <div class="pro-cta">
+                <div>
+                  <span>Need the production layer?</span>
+                  <strong>DemoSprint Pro</strong>
+                  <p>
+                    Three coded directions, two proposal formats, offline
+                    tools, checklists, and an individual commercial license.
+                  </p>
+                </div>
+                <a
+                  class="button button-dark"
+                  href="https://whop.com/demosprint/demosprint-pro/"
+                >
+                  Inspect the $299 bundle
+                </a>
+                <small>
+                  First release. No testimonials or guaranteed results.
+                  FIRST50 saves $50 through June 21, 2026.
+                </small>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="principles">
+        <article>
+          <span>01</span>
+          <h3>Specific beats impressive</h3>
+          <p>
+            A narrow direction tied to one business problem is more useful than
+            a polished but generic redesign.
+          </p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Effort follows evidence</h3>
+          <p>
+            Increase unpaid effort only when budget, authority, urgency, and
+            problem clarity become more concrete.
+          </p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>A demo is not the deliverable</h3>
+          <p>
+            Show enough to make the direction discussable. Keep production
+            work behind an approved scope and payment.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Built by
+        <a href="https://github.com/cloudycotton">Saksham Sarda</a>.
+        Source available under the MIT License.
+      </p>
+      <p>DemoSprint Lite stores and transmits nothing.</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
