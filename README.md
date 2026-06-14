@@ -1,5 +1,7 @@
 # DemoSprint Lite
 
+![DemoSprint Lite pre-proposal qualifier](./assets/card.png)
+
 DemoSprint Lite is a free, browser-only pre-proposal qualifier for independent
 web designers and developers.
 
