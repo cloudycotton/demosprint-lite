@@ -1,5 +1,7 @@
 # DemoSprint Lite
 
+[![RepoRanker](https://reporanker.com/badge/cloudycotton/demosprint-lite)](https://reporanker.com/repos/cloudycotton/demosprint-lite)
+
 ![DemoSprint Lite pre-proposal qualifier](./assets/card.png)
 
 DemoSprint Lite is a free, browser-only pre-proposal qualifier for independent
